@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.power-profile-toggle" 
+          path="/org/gnome/shell/extensions/power-profile-toggle/">
+    <key name="toggle-profile" type="as">
+      <default><![CDATA[['<Super>y']]]></default>
+      <summary>Toggle Power Profile</summary>
+      <description>Keybinding to toggle between powersave, balanced and performance profiles.</description>
+    </key>
+  </schema>
+</schemalist>

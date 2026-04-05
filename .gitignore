@@ -1,0 +1,29 @@
+# Compiled GSettings Schemas
+schemas/gschemas.compiled
+
+# Logs
+*.log
+
+# Editor / IDE backups and swap files
+*~
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Nix/Direnv
+.direnv/
+result
+result-*
+
+# Local debug/test scripts (opcional manter se for ferramenta de dev)
+# test_dbus.js

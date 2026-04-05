@@ -1,0 +1,10 @@
+{
+  "name": "Power Profile Toggle",
+  "description": "Toggle between power profiles using a keybinding (powersave -> balanced -> performance)",
+  "uuid": "power-profile-toggle@com.gituhub.guirialli",
+  "settings-schema": "org.gnome.shell.extensions.power-profile-toggle",
+  "shell-version": ["45", "46", "47", "48", "49"],
+  "session-modes": ["user"],
+  "version": 1,
+  "url": ""
+}
